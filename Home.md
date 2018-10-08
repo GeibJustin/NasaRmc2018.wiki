@@ -2,3 +2,6 @@
 
 #### Style Guide (Google C++ Style Guide):
 https://google.github.io/styleguide/cppguide.html#Nonstandard_Extensions
+
+#### Items in Progress:
+- [ ] Updating file documentation and making code more readable
